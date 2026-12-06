@@ -1,0 +1,17 @@
+name: Validate Registry & Checksums
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Validate schema & verify remote .grovepack SHA-256 checksums
+        run: node scripts/validate-registry.mjs registry.json --verify-remote
