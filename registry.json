@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-06T11:33:36Z",
+  "updated_at": "2026-12-06T12:15:00Z",
   "extensions": [
     {
       "id": "chess",
@@ -173,30 +173,6 @@
       "packs": [
         "creative"
       ]
-    },
-    {
-      "id": "ai-chat",
-      "name": "AI Chat",
-      "tagline": "Multi-session AI chat workspace with sidebar, agent switcher, and quick search",
-      "description": "Multi-session AI chat workspace with sidebar, agent switcher, and quick search",
-      "category": "workspace",
-      "author": "Stan",
-      "verified": true,
-      "screenshots": [],
-      "latestVersion": "1.0.0",
-      "sdkVersion": "^1.0.0",
-      "downloadUrl": "https://github.com/Stan-btw/grove-ext-ai-chat/releases/download/v1.0.0/ai-chat-v1.0.0.grovepack",
-      "sha256": "4551945631374aed854149502e383d5aa37102b1b92d816240d857117ee6e1e2",
-      "sizeBytes": 408849,
-      "capabilities": [
-        "spawn_windows",
-        "dashboard_tab",
-        "storage"
-      ],
-      "hasSidecar": false,
-      "repository": "https://github.com/Stan-btw/grove-ext-ai-chat",
-      "updatedAt": "2026-12-06T02:51:31Z",
-      "packs": []
     },
     {
       "id": "anansi",
