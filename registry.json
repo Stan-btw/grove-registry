@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-06T01:12:00Z",
+  "updated_at": "2026-12-06T01:24:36Z",
   "extensions": [
     {
       "id": "chess",
@@ -14,13 +14,19 @@
       "latestVersion": "1.0.0",
       "sdkVersion": "^1.0.0",
       "downloadUrl": "https://github.com/Stan-btw/grove-ext-chess/releases/download/v1.0.0/chess-v1.0.0.grovepack",
-      "sha256": "b9eb58887b685dda15a19d359775347514039360a09f6cd1dfa614b9a2f64993",
-      "sizeBytes": 60816,
-      "capabilities": ["spawn_windows", "dashboard_tab", "storage"],
+      "sha256": "cb0bc3bfee356bafd2051197d0de263abc3a4195bac0264e1da8343c60a2c98b",
+      "sizeBytes": 60336,
+      "capabilities": [
+        "spawn_windows",
+        "dashboard_tab",
+        "storage"
+      ],
       "hasSidecar": false,
       "repository": "https://github.com/Stan-btw/grove-ext-chess",
       "updatedAt": "2026-12-06T01:12:00Z",
-      "packs": ["media-games"]
+      "packs": [
+        "media-games"
+      ]
     },
     {
       "id": "piano",
@@ -34,13 +40,139 @@
       "latestVersion": "1.0.0",
       "sdkVersion": "^1.0.0",
       "downloadUrl": "https://github.com/Stan-btw/grove-ext-piano/releases/download/v1.0.0/piano-v1.0.0.grovepack",
-      "sha256": "cd6a0fc7e83d1406637faee82fc3c830ae7afea029f7f787e774c1731b6efea0",
-      "sizeBytes": 56686,
-      "capabilities": ["spawn_windows", "dashboard_tab"],
+      "sha256": "19a0573dfed05baa79c976797f92bb0397a915c9c0ced9206c04157e57f02357",
+      "sizeBytes": 56127,
+      "capabilities": [
+        "spawn_windows",
+        "dashboard_tab"
+      ],
       "hasSidecar": false,
       "repository": "https://github.com/Stan-btw/grove-ext-piano",
       "updatedAt": "2026-12-06T01:12:00Z",
-      "packs": ["media-games"]
+      "packs": [
+        "media-games"
+      ]
+    },
+    {
+      "id": "duck-hunt",
+      "name": "Duck Hunt",
+      "tagline": "Shoot ducks before they escape across 4 arcade waves",
+      "description": "Classic arcade duck-shooting mini-game inside Grove with 4 escalating waves and score tracking.",
+      "category": "games",
+      "author": "Stan",
+      "verified": true,
+      "screenshots": [],
+      "latestVersion": "1.0.0",
+      "sdkVersion": "^1.0.0",
+      "downloadUrl": "https://github.com/Stan-btw/grove-ext-duck-hunt/releases/download/v1.0.0/duck-hunt-v1.0.0.grovepack",
+      "sha256": "e067eca42e873cf4ff698fb7e93678e02d6a0676c2dd61c0955797389a694c3f",
+      "sizeBytes": 55768,
+      "capabilities": [
+        "spawn_windows",
+        "dashboard_tab"
+      ],
+      "hasSidecar": false,
+      "repository": "https://github.com/Stan-btw/grove-ext-duck-hunt",
+      "updatedAt": "2026-12-06T01:22:15Z",
+      "packs": [
+        "media-games"
+      ]
+    },
+    {
+      "id": "typing-practice",
+      "name": "Typing Practice",
+      "tagline": "Improve your typing speed (WPM) and accuracy with quick runs",
+      "description": "Clean typing speed & accuracy trainer with live WPM tracking and keyboard visual cues.",
+      "category": "utilities",
+      "author": "Stan",
+      "verified": true,
+      "screenshots": [],
+      "latestVersion": "1.0.0",
+      "sdkVersion": "^1.0.0",
+      "downloadUrl": "https://github.com/Stan-btw/grove-ext-typing-practice/releases/download/v1.0.0/typing-practice-v1.0.0.grovepack",
+      "sha256": "5dd47b4e74e5f17a54430bfdafcb7d626dcea6aa4f51e8682be75e7428b4dbd2",
+      "sizeBytes": 56727,
+      "capabilities": [
+        "spawn_windows",
+        "dashboard_tab"
+      ],
+      "hasSidecar": false,
+      "repository": "https://github.com/Stan-btw/grove-ext-typing-practice",
+      "updatedAt": "2026-12-06T01:22:15Z",
+      "packs": []
+    },
+    {
+      "id": "survivors",
+      "name": "Grove Survivors",
+      "tagline": "3D voxel diorama roguelite horde survival game (60 FPS)",
+      "description": "Procedural 3D voxel roguelite built with Three.js: auto-fire weapons, XP gems, Garlic & Lightning upgrades, and boss fights.",
+      "category": "games",
+      "author": "Stan",
+      "verified": true,
+      "screenshots": [],
+      "latestVersion": "1.0.0",
+      "sdkVersion": "^1.0.0",
+      "downloadUrl": "https://github.com/Stan-btw/grove-ext-survivors/releases/download/v1.0.0/survivors-v1.0.0.grovepack",
+      "sha256": "bbcbee831340f8a7d9a5e7e084a36717172898a253d7bb6c003fa1e9ce448629",
+      "sizeBytes": 183154,
+      "capabilities": [
+        "spawn_windows",
+        "dashboard_tab"
+      ],
+      "hasSidecar": false,
+      "repository": "https://github.com/Stan-btw/grove-ext-survivors",
+      "updatedAt": "2026-12-06T01:22:34Z",
+      "packs": [
+        "media-games"
+      ]
+    },
+    {
+      "id": "sovereign",
+      "name": "Sovereign",
+      "tagline": "4X Dynastic Grand Strategy & Tactical Grid Battles (CK3 × Fire Emblem)",
+      "description": "Create your dynasty founder, grow your realm to an Empire, plot intrigues, and command tactical grid battles.",
+      "category": "games",
+      "author": "Stan",
+      "verified": true,
+      "screenshots": [],
+      "latestVersion": "1.0.0",
+      "sdkVersion": "^1.0.0",
+      "downloadUrl": "https://github.com/Stan-btw/grove-ext-sovereign/releases/download/v1.0.0/sovereign-v1.0.0.grovepack",
+      "sha256": "cd2dfb3df2a0f02ba72d24b5ac58fa9f490b46a53ed645eced976a4826ed4ee1",
+      "sizeBytes": 45690,
+      "capabilities": [
+        "spawn_windows",
+        "dashboard_tab"
+      ],
+      "hasSidecar": false,
+      "repository": "https://github.com/Stan-btw/grove-ext-sovereign",
+      "updatedAt": "2026-12-06T01:22:52Z",
+      "packs": []
+    },
+    {
+      "id": "sheets",
+      "name": "Sheets",
+      "tagline": "Fast spreadsheet editor with formulas, CSV/TSV support, and formatting",
+      "description": "Native-feeling monochrome spreadsheet with formula engine, multi-sheet workbooks, number formatting, and CSV import/export.",
+      "category": "workspace",
+      "author": "Stan",
+      "verified": true,
+      "screenshots": [],
+      "latestVersion": "1.0.0",
+      "sdkVersion": "^1.0.0",
+      "downloadUrl": "https://github.com/Stan-btw/grove-ext-sheets/releases/download/v1.0.0/sheets-v1.0.0.grovepack",
+      "sha256": "ebc62379fcbed1bd812aca2f7d6ba8bf912ab777b0b9e51377e00aa44a20c3eb",
+      "sizeBytes": 24239,
+      "capabilities": [
+        "spawn_windows",
+        "dashboard_tab"
+      ],
+      "hasSidecar": false,
+      "repository": "https://github.com/Stan-btw/grove-ext-sheets",
+      "updatedAt": "2026-12-06T01:23:10Z",
+      "packs": [
+        "creative"
+      ]
     }
   ]
 }
