@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-06T02:52:01Z",
+  "updated_at": "2026-12-06T11:33:36Z",
   "extensions": [
     {
       "id": "chess",
@@ -682,6 +682,134 @@
       "hasSidecar": false,
       "repository": "https://github.com/Stan-btw/grove-ext-tv",
       "updatedAt": "2026-12-06T02:51:39Z",
+      "packs": []
+    },
+    {
+      "id": "system-monitor",
+      "name": "System Monitor",
+      "tagline": "Live CPU, memory, storage, battery and network stats with graphs",
+      "description": "Live CPU, memory, storage, battery and network stats with graphs",
+      "category": "devops",
+      "author": "Stan",
+      "verified": true,
+      "screenshots": [],
+      "latestVersion": "1.0.0",
+      "sdkVersion": "^1.0.0",
+      "downloadUrl": "https://github.com/Stan-btw/grove-ext-system-monitor/releases/download/v1.0.0/system-monitor-v1.0.0.grovepack",
+      "sha256": "9263aae981b806e6b03673a7e9b4c4ff88f34173e2a1739b8e045581e58fdf72",
+      "sizeBytes": 6227,
+      "capabilities": [
+        "spawn_windows",
+        "dashboard_tab",
+        "system_metrics"
+      ],
+      "hasSidecar": false,
+      "repository": "https://github.com/Stan-btw/grove-ext-system-monitor",
+      "updatedAt": "2026-12-06T11:31:18Z",
+      "packs": []
+    },
+    {
+      "id": "thoughts",
+      "name": "Thoughts",
+      "tagline": "Floating side drawer to capture ideas, notes, links, and images instantly, with Vault export and AI tools",
+      "description": "Floating side drawer to capture ideas, notes, links, and images instantly, with Vault export and AI tools",
+      "category": "workspace",
+      "author": "Stan",
+      "verified": true,
+      "screenshots": [],
+      "latestVersion": "1.0.0",
+      "sdkVersion": "^1.0.0",
+      "downloadUrl": "https://github.com/Stan-btw/grove-ext-thoughts/releases/download/v1.0.0/thoughts-v1.0.0.grovepack",
+      "sha256": "1d24631aca65dd6da0b2d7cffd7614103167b6661a7496cf30aaff1d52bd9ec2",
+      "sizeBytes": 31619,
+      "capabilities": [
+        "spawn_windows",
+        "dashboard_tab",
+        "register_agent_tools",
+        "write_files",
+        "storage"
+      ],
+      "hasSidecar": false,
+      "repository": "https://github.com/Stan-btw/grove-ext-thoughts",
+      "updatedAt": "2026-12-06T11:31:29Z",
+      "packs": []
+    },
+    {
+      "id": "vault",
+      "name": "Note",
+      "tagline": "Obsidian-style Markdown note manager with wikilinks, graph view, split editor, and AI tools",
+      "description": "Obsidian-style Markdown note manager with wikilinks, graph view, split editor, and AI tools",
+      "category": "workspace",
+      "author": "Stan",
+      "verified": true,
+      "screenshots": [],
+      "latestVersion": "1.0.0",
+      "sdkVersion": "^1.0.0",
+      "downloadUrl": "https://github.com/Stan-btw/grove-ext-vault/releases/download/v1.0.0/vault-v1.0.0.grovepack",
+      "sha256": "320b759bc57ecca45dc6d86b318ad7b630df51bc050aaf7d3e920576cf0b6da0",
+      "sizeBytes": 434368,
+      "capabilities": [
+        "spawn_windows",
+        "dashboard_tab",
+        "register_agent_tools",
+        "read_files",
+        "write_files",
+        "storage"
+      ],
+      "hasSidecar": false,
+      "repository": "https://github.com/Stan-btw/grove-ext-vault",
+      "updatedAt": "2026-12-06T11:31:40Z",
+      "packs": []
+    },
+    {
+      "id": "vector",
+      "name": "Vector Studio",
+      "tagline": "Full vector design studio with pages, layers, boolean ops, design lint/contrast audit, and code generation (React/Tailwind, CSS, SVG, .pen).",
+      "description": "Full vector design studio with pages, layers, boolean ops, design lint/contrast audit, and code generation (React/Tailwind, CSS, SVG, .pen).",
+      "category": "creative",
+      "author": "Stan",
+      "verified": true,
+      "screenshots": [],
+      "latestVersion": "1.0.0",
+      "sdkVersion": "^1.0.0",
+      "downloadUrl": "https://github.com/Stan-btw/grove-ext-vector/releases/download/v1.0.0/vector-v1.0.0.grovepack",
+      "sha256": "0df70fd31bf3a6325fdbe2c483ec39ae5956a8b0b7093e2deedc2c42c532a5eb",
+      "sizeBytes": 110534,
+      "capabilities": [
+        "spawn_windows",
+        "dashboard_tab",
+        "storage"
+      ],
+      "hasSidecar": false,
+      "repository": "https://github.com/Stan-btw/grove-ext-vector",
+      "updatedAt": "2026-12-06T11:31:51Z",
+      "packs": []
+    },
+    {
+      "id": "wiki",
+      "name": "Wiki",
+      "tagline": "Knowledge base & Markdown wiki with git changelog, backlinks, and AI tools",
+      "description": "Knowledge base & Markdown wiki with git changelog, backlinks, and AI tools",
+      "category": "workspace",
+      "author": "Stan",
+      "verified": true,
+      "screenshots": [],
+      "latestVersion": "1.0.0",
+      "sdkVersion": "^1.0.0",
+      "downloadUrl": "https://github.com/Stan-btw/grove-ext-wiki/releases/download/v1.0.0/wiki-v1.0.0.grovepack",
+      "sha256": "150917b8acd5a435cb582fe8416e1512e75e40a7eab28948a9222d4098456b94",
+      "sizeBytes": 445616,
+      "capabilities": [
+        "spawn_windows",
+        "dashboard_tab",
+        "register_agent_tools",
+        "read_files",
+        "write_files",
+        "storage"
+      ],
+      "hasSidecar": false,
+      "repository": "https://github.com/Stan-btw/grove-ext-wiki",
+      "updatedAt": "2026-12-06T11:32:03Z",
       "packs": []
     }
   ]
