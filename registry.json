@@ -113,8 +113,8 @@
       "latestVersion": "1.0.0",
       "sdkVersion": "^1.0.0",
       "downloadUrl": "https://github.com/Stan-btw/grove-ext-survivors/releases/download/v1.0.0/survivors-v1.0.0.grovepack",
-      "sha256": "bbcbee831340f8a7d9a5e7e084a36717172898a253d7bb6c003fa1e9ce448629",
-      "sizeBytes": 183154,
+      "sha256": "ded076ccf1802f11287b1e6e7ca29595d883c16daaca9d8f3015e7c0fc6668b2",
+      "sizeBytes": 182759,
       "capabilities": [
         "spawn_windows",
         "dashboard_tab"
@@ -138,8 +138,8 @@
       "latestVersion": "1.0.0",
       "sdkVersion": "^1.0.0",
       "downloadUrl": "https://github.com/Stan-btw/grove-ext-sovereign/releases/download/v1.0.0/sovereign-v1.0.0.grovepack",
-      "sha256": "cd2dfb3df2a0f02ba72d24b5ac58fa9f490b46a53ed645eced976a4826ed4ee1",
-      "sizeBytes": 45690,
+      "sha256": "aa52768a4f85557a91c8e78b172e17c2b8c33b69ebd71e6d5151f7997821f3b7",
+      "sizeBytes": 45294,
       "capabilities": [
         "spawn_windows",
         "dashboard_tab"
@@ -161,8 +161,8 @@
       "latestVersion": "1.0.0",
       "sdkVersion": "^1.0.0",
       "downloadUrl": "https://github.com/Stan-btw/grove-ext-sheets/releases/download/v1.0.0/sheets-v1.0.0.grovepack",
-      "sha256": "ebc62379fcbed1bd812aca2f7d6ba8bf912ab777b0b9e51377e00aa44a20c3eb",
-      "sizeBytes": 24239,
+      "sha256": "1b6446f9594a0d567a736cbc881abf765aee523ce409d5d700cd9283d2698ac5",
+      "sizeBytes": 23795,
       "capabilities": [
         "spawn_windows",
         "dashboard_tab"
